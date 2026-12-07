@@ -29,8 +29,8 @@ She has also stretched her range. Christine came to the team focused on realisti
 
 **Featured Work**
 
-![](/images/blog/screenshot_2026-08-25_at_12.30.28_am.png "Small Stylized Leather Bag")
+![](/images/blog/screenshot_2026-08-25_at_12.30.28_am.png "Small Stylized Leather Bag ")
 
-\[Image 2: asset name and a one-line caption]
+![](/images/blog/screenshot_2026-06-16_at_1.24.00_am.png "Stylized Outhouse - Produced from Department Concept Art")
 
-\[Image 3: asset name and a one-line caption]
+![](/images/blog/screenshot_2026-04-03_at_5.43.00_pm.png "Stylized Wooden Hoe Tool")
