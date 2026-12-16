@@ -9,6 +9,7 @@ date: 2026-12-15
 category: Behind the Scenes
 coverImage: /images/blog/01_featured_save_screen.png
 featured: false
+readTime: 3 Minutes
 ---
 # A Journey into Game UI
 
